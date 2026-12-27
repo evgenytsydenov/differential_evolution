@@ -1,7 +1,7 @@
 # Differential evolution algorithm
 
 This is a .NET implementation of the differential evolution algorithm for global optimization of multivariable functions.
-The implementation is mostly based on the [SciPy](https://github.com/scipy/scipy/blob/v1.3.2/scipy/optimize/_differentialevolution.py) realization.
+It is mostly based on the [SciPy](https://github.com/scipy/scipy/blob/v1.3.2/scipy/optimize/_differentialevolution.py) implementation.
 
 ## Work description
 
@@ -9,7 +9,7 @@ The optimization starts with population initialization by Random or Latin Hyperc
 At each step the algorithm creates trial candidates by changing existing solutions
 in accordance with mutation strategies and recombination property.
 If the trial individual is better than the original one, it takes its place.  
-The optimization continues until the iterations count is more than MaxIteration property
+The optimization continues until the iterations count is more than MaxIterations property
 or until the solver converges.
 
 The list of supported mutation strategies:
